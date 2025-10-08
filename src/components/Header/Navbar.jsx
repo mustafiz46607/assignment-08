@@ -3,7 +3,7 @@ import gitIcon from "../../assets/githubIcon.png";
 import logo from "../../assets/logo.png"
 const Navbar = () => {
      const links =<>
-            <li className='m-2 text-[#000000e6] text-sm font-semibold bg-[var(--Linear,_linear-gradient(125.07deg,rgba(99,46,227,1),rgba(159,98,242,1)_100%))] bg-clip-text '>Home</li>
+            <li className='m-2  bg-[linear-gradient(125.07deg,rgba(99,46,227,1),rgba(159,98,242,1)_100%)] bg-clip-text text-transparent '>Home</li>
             <li className='m-2 text-[#000000e6] text-sm font-semibold'>Apps</li>
             <li className='m-2 text-[#000000e6] text-sm font-semibold'>Instalation</li>
         </>
@@ -21,7 +21,7 @@ const Navbar = () => {
         {links}
       </ul>
     </div>
-    <a className="btn btn-ghost text-xl bg-[var(--Linear,_linear-gradient(125.07deg,rgba(99,46,227,1),rgba(159,98,242,1)_100%))]"><img className='w-[40px]' src={logo} alt="" />HERO.IO</a>
+    <a className="btn btn-ghost text-xl  bg-[linear-gradient(125.07deg,rgba(99,46,227,1),rgba(159,98,242,1)_100%)] bg-clip-text text-transparent"><img className='w-[40px]' src={logo} alt="" />HERO.IO</a>
   </div>
   <div className="navbar-center hidden lg:flex">
     <ul className="menu menu-horizontal px-1">
@@ -29,7 +29,7 @@ const Navbar = () => {
     </ul>
   </div>
   <div className="navbar-end">
-    <a className="btn bg-[linear-gradient(125.07deg,rgba(99,46,227,1),rgba(159,98,242,1)_100%)]"> <img src={gitIcon} alt="" /> Contribute</a>
+    <a className="btn bg-[linear-gradient(125.07deg,rgba(99,46,227,1),rgba(159,98,242,1)_100%)] text-white"> <img src={gitIcon} alt="" /> Contribute</a>
   </div>
 </div>
     );

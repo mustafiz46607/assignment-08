@@ -1,0 +1,50 @@
+import React from 'react';
+import playStore from "../../assets/playstore.png";
+import appleStore from "../../assets/applestore.png";
+import heroImage from "../../assets/hero.png"
+const Banner = () => {
+    return (
+        <div className='max-w-[1240px] mx-auto bg-[#f5f5f599]'>
+            <div className=" bg-[#f5f5f599] p-10">
+                <div className=" text-center">
+                    <div className="">
+                        <h1 className="text-5xl font-bold text-[#001931]">We Build <br /><span className=' bg-[linear-gradient(125.07deg,rgba(99,46,227,1),rgba(159,98,242,1)_100%)] bg-clip-text text-transparent'>Productive</span> Apps</h1>
+                        <p className="py-6 text-[#627382]">
+                            At HERO.IO , we craft innovative apps designed to make everyday life simpler, smarter, and more exciting.Our goal is to turn your ideas into digital experiences that truly make an impact.
+                        </p>
+                        <button className="btn text-[#001931] m-2"> <img src={playStore} alt="" />Google Play</button>
+                        <button className="btn text-[#001931] m-2"> <img src={appleStore} alt="" />App Store</button>
+                    </div>
+                </div>
+            </div>
+            <img src={heroImage} className='pl-35 bg-[#f5f5f599]' alt="" />
+            <div className='bg-[linear-gradient(125.07deg,rgba(99,46,227,1),rgba(159,98,242,1)_100%)] p-6'>
+                <h1 className='text-4xl font-bold text-white text-center'>Trusted by Millions, Built for You</h1>
+
+                <div className='flex justify-around items-center p-5 text-white'>
+                    <div className="text-center">
+                        <div className="">Total Downloads</div>
+                        <div className="text-5xl font-extrabold">29.6M</div>
+                        <div className="">21% more than last month</div>
+                    </div>
+
+                    <div className="text-center">
+                        <div className="">Total Reviews</div>
+                        <div className="text-5xl font-extrabold">906K</div>
+                        <div className="">46% more than last month</div>
+                    </div>
+
+                    <div className="text-center">
+                        <div className="">Active Apps</div>
+                        <div className="text-5xl font-extrabold">132+</div>
+                        <div className="">31 more will Launch</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+    );
+};
+
+export default Banner;
