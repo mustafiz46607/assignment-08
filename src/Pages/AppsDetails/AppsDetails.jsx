@@ -49,7 +49,7 @@ const AppsDetails = () => {
             </div>
 
             <div>
-                <h1 className='text-2xl font-bold text-[#001931] my-4'>Ratings</h1>
+                <h1 className='text-2xl font-bold text-[#001931] my-4 pl-4'>Ratings</h1>
             </div>
 
             <div>

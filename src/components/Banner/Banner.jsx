@@ -2,6 +2,7 @@ import React from 'react';
 import playStore from "../../assets/playstore.png";
 import appleStore from "../../assets/applestore.png";
 import heroImage from "../../assets/hero.png"
+import { Link } from 'react-router';
 const Banner = () => {
     return (
         <div className='max-w-[1240px] mx-auto bg-[#f5f5f599]'>
@@ -12,12 +13,12 @@ const Banner = () => {
                         <p className="py-6 text-[#627382]">
                             At HERO.IO , we craft innovative apps designed to make everyday life simpler, smarter, and more exciting.Our goal is to turn your ideas into digital experiences that truly make an impact.
                         </p>
-                        <button className="btn text-[#001931] m-2"> <img src={playStore} alt="" />Google Play</button>
-                        <button className="btn text-[#001931] m-2"> <img src={appleStore} alt="" />App Store</button>
+                        <Link to={'https://play.google.com/store/games?hl=en'}><button className="btn text-[#001931] m-2"> <img src={playStore} alt="" />Google Play</button></Link>
+                       <Link to={'https://www.apple.com/store'}> <button className="btn text-[#001931] m-2"> <img src={appleStore} alt="" />App Store</button> </Link>
                     </div>
                 </div>
             </div>
-            <img src={heroImage} className='md:pl-35 bg-[#f5f5f599]' alt="" />
+            <div className='  bg-[#f5f5f599]'><img src={heroImage} className='md:pl-35  ' alt="" /></div>
             <div className='bg-[linear-gradient(125.07deg,rgba(99,46,227,1),rgba(159,98,242,1)_100%)] p-6'>
                 <h1 className='text-4xl font-bold text-white text-center'>Trusted by Millions, Built for You</h1>
 

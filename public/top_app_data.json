@@ -4,17 +4,17 @@
     "title": "ChatEase",
     "companyName": "SoftWave Ltd",
     "id": 1,
-    "description": "ChatEase is a next-generation chat application designed for seamless real-time communication between individuals and groups. It combines AI-powered message suggestions, emoji prediction, and auto-translation to make conversations smarter and faster. The app also includes advanced privacy controls, customizable themes, and cloud sync for accessing your chats from multiple devices. Push notifications ensure you never miss a message, while its end-to-end encryption keeps your data secure. ChatEase provides a smooth interface with minimal battery usage and is ideal for personal chats, team collaboration, and joining public communities.",
+    "description": "ChatEase is a next-generation chat application designed for seamless real-time communication between individuals and groups. It combines AI-powered message suggestions, emoji prediction, and auto-translation to make conversations smarter and faster. The app also includes advanced privacy controls, customizable themes, and cloud sync for accessing your chats from multiple devices. Whether you’re chatting with friends, collaborating with your team, or joining public communities, ChatEase provides a smooth and responsive interface with minimal battery usage. Push notifications ensure you never miss a message, while its end-to-end encryption keeps your data secure. ChatEase is the perfect blend of convenience, performance, and security in one compact messaging solution.",
     "size": 45,
     "reviews": "1.2K",
     "ratingAvg": 4.5,
     "downloads": "5M",
     "ratings": [
-      { "name": "1 star", "count": 200 },
-      { "name": "2 star", "count": 250 },
-      { "name": "3 star", "count": 350 },
-      { "name": "4 star", "count": 450 },
-      { "name": "5 star", "count": 500 }
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 70 },
+      { "name": "3 star", "count": 130 },
+      { "name": "4 star", "count": 400 },
+      { "name": "5 star", "count": 550 }
     ]
   },
   {
@@ -22,17 +22,17 @@
     "title": "DocuPro",
     "companyName": "ByteStack Technologies",
     "id": 2,
-    "description": "DocuPro is a cloud-based document collaboration platform for professionals, students, and businesses. It allows creating, editing, and sharing files in real time with advanced formatting and version control. Teams can co-edit documents with instant updates and live chat integration. Automatic cloud backups ensure work is never lost. AI proofreading and grammar correction help write confidently. It supports PDF conversion, digital signatures, and offline editing. With an intuitive interface and keyboard shortcuts, DocuPro enhances productivity and secures all your documentation needs wherever you are.",
+    "description": "DocuPro is a powerful cloud-based document collaboration platform built for professionals, students, and businesses. It lets you create, edit, and share files in real time with advanced formatting tools and version control. Teams can co-edit the same document with instant updates and live chat integration. DocuPro also supports automatic cloud backups, ensuring your work is never lost. The app’s intuitive UI and keyboard shortcuts improve productivity, while its AI proofreading and grammar correction features help you write confidently. With support for PDF conversion, digital signatures, and offline editing, DocuPro offers a complete and secure solution for your documentation needs anywhere, anytime.",
     "size": 82,
     "reviews": "860K",
     "ratingAvg": 4.2,
     "downloads": "4.2M",
     "ratings": [
-      { "name": "1 star", "count": 150 },
-      { "name": "2 star", "count": 200 },
-      { "name": "3 star", "count": 300 },
-      { "name": "4 star", "count": 400 },
-      { "name": "5 star", "count": 450 }
+      { "name": "1 star", "count": 60 },
+      { "name": "2 star", "count": 80 },
+      { "name": "3 star", "count": 140 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 280 }
     ]
   },
   {
@@ -40,17 +40,17 @@
     "title": "TaskFlow",
     "companyName": "Organizo",
     "id": 3,
-    "description": "TaskFlow is a smart project management and productivity app that simplifies task organization, tracking, and completion. Teams and individuals can create detailed to-do lists, assign deadlines, and monitor progress visually with Kanban boards. Built-in reminders, calendar view, and real-time notifications ensure nothing slips through the cracks. Integration with Slack, Google Drive, and Trello enables smoother workflows. TaskFlow’s analytics dashboard provides insights into performance and task completion trends. Perfect for work, school, or personal goals, TaskFlow keeps users organized, focused, and productive.",
+    "description": "TaskFlow is a smart project management and productivity app that simplifies how you organize, track, and complete daily tasks. It enables teams and individuals to create detailed to-do lists, assign deadlines, and monitor progress visually with Kanban-style boards. With its built-in reminders, calendar view, and real-time notifications, TaskFlow ensures nothing slips through the cracks. The app also integrates with popular tools like Slack, Google Drive, and Trello for a smoother workflow. TaskFlow’s analytics dashboard provides insights into performance and task completion trends. Whether for work, school, or personal goals, TaskFlow helps you stay productive, organized, and focused on what matters most.",
     "size": 60,
     "reviews": "2.1K",
     "ratingAvg": 4.7,
     "downloads": "7.5M",
     "ratings": [
-      { "name": "1 star", "count": 250 },
-      { "name": "2 star", "count": 300 },
-      { "name": "3 star", "count": 400 },
-      { "name": "4 star", "count": 500 },
-      { "name": "5 star", "count": 700 }
+      { "name": "1 star", "count": 90 },
+      { "name": "2 star", "count": 120 },
+      { "name": "3 star", "count": 190 },
+      { "name": "4 star", "count": 600 },
+      { "name": "5 star", "count": 1100 }
     ]
   },
   {
@@ -58,17 +58,17 @@
     "title": "FitTrack",
     "companyName": "ActivePulse Inc.",
     "id": 4,
-    "description": "FitTrack is a health and fitness app that helps users achieve wellness goals with personalized insights. It tracks workouts, steps, heart rate, and sleep patterns using motion sensors. Guided workout plans, nutrition tracking, and hydration reminders support a balanced lifestyle. Users can set goals, view progress charts, and sync with wearables for real-time data. Motivational badges and daily challenges turn fitness into an engaging experience, promoting consistency, discipline, and measurable results. FitTrack ensures a complete wellness journey for users of all fitness levels.",
+    "description": "FitTrack is a health and fitness tracking app designed to help you achieve your wellness goals with personalized insights. It automatically records your workouts, steps, heart rate, and sleep patterns using advanced motion sensors. FitTrack also includes guided workout plans, nutrition tracking, and hydration reminders to keep your lifestyle balanced. Users can set custom goals and track progress through visual charts and weekly summaries. The app syncs with smartwatches and wearables for accurate real-time data. With motivational badges and daily challenges, FitTrack turns your fitness journey into an engaging experience that promotes consistency, discipline, and measurable results.",
     "size": 55,
     "reviews": "1.5K",
     "ratingAvg": 4.3,
     "downloads": "6.2M",
     "ratings": [
-      { "name": "1 star", "count": 200 },
-      { "name": "2 star", "count": 250 },
-      { "name": "3 star", "count": 350 },
-      { "name": "4 star", "count": 400 },
-      { "name": "5 star", "count": 500 }
+      { "name": "1 star", "count": 100 },
+      { "name": "2 star", "count": 130 },
+      { "name": "3 star", "count": 180 },
+      { "name": "4 star", "count": 500 },
+      { "name": "5 star", "count": 590 }
     ]
   },
   {
@@ -76,17 +76,17 @@
     "title": "NoteSpace",
     "companyName": "CloudSync",
     "id": 5,
-    "description": "NoteSpace is a lightweight note-taking app that syncs across all devices. It supports quick ideas, long journals, and collaborative notes. Cloud sync ensures data is safely backed up. Rich text editing, dark mode, tags, offline access, and secure sharing make note management seamless. Students, professionals, and writers can organize thoughts effortlessly. NoteSpace’s simple interface ensures notes are accessible anytime, making it ideal for creative and productive work. Its responsive design combines functionality with ease of use for maximum efficiency.",
+    "description": "NoteSpace is a lightweight and elegant note-taking app that syncs across all your devices. It’s designed for quick ideas, long journals, and collaborative notes. With automatic cloud synchronization, your notes are safely backed up and instantly available anywhere. The app features rich text editing, dark mode, tags for organization, and offline access. Users can also share notes with others via secure links or real-time editing. Whether you’re a student, writer, or professional, NoteSpace makes it effortless to organize your thoughts and tasks in one clean interface. It’s simple, fast, and always ready when inspiration strikes.",
     "size": 35,
     "reviews": "950K",
     "ratingAvg": 4.1,
     "downloads": "3.8M",
     "ratings": [
-      { "name": "1 star", "count": 150 },
-      { "name": "2 star", "count": 200 },
-      { "name": "3 star", "count": 250 },
-      { "name": "4 star", "count": 300 },
-      { "name": "5 star", "count": 350 }
+      { "name": "1 star", "count": 60 },
+      { "name": "2 star", "count": 100 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 320 },
+      { "name": "5 star", "count": 320 }
     ]
   },
   {
@@ -94,17 +94,17 @@
     "title": "PhotoNest",
     "companyName": "Visionary Pixels",
     "id": 6,
-    "description": "PhotoNest is an intelligent photo editing app that transforms ordinary pictures into professional-quality visuals. It includes filters, background blur, AI object removal, and color correction. Smart enhancements adjust brightness, contrast, and tone automatically. Users can export high-resolution images, create albums, apply watermarks, and use cloud backup. Designed for beginners and experts, PhotoNest combines simplicity, power, and creativity into one seamless photo editing experience. The app also enables fast social sharing and easy organization of memories for photographers and hobbyists alike.",
+    "description": "PhotoNest is an intelligent photo editing and management app that transforms ordinary pictures into professional-quality visuals. It offers a full suite of editing tools including filters, background blur, AI object removal, and color correction. PhotoNest’s smart enhancement feature automatically adjusts brightness, contrast, and tone to make your photos stand out. The app supports high-resolution exports and quick sharing to social media platforms. Users can create albums, apply watermarks, and use cloud backup to protect their work. Designed for both beginners and experts, PhotoNest combines simplicity, power, and creativity into one seamless photo editing experience.",
     "size": 90,
     "reviews": "3.1K",
     "ratingAvg": 4.8,
     "downloads": "9.5M",
     "ratings": [
-      { "name": "1 star", "count": 300 },
-      { "name": "2 star", "count": 350 },
-      { "name": "3 star", "count": 400 },
-      { "name": "4 star", "count": 500 },
-      { "name": "5 star", "count": 900 }
+      { "name": "1 star", "count": 100 },
+      { "name": "2 star", "count": 120 },
+      { "name": "3 star", "count": 180 },
+      { "name": "4 star", "count": 700 },
+      { "name": "5 star", "count": 2000 }
     ]
   },
   {
@@ -112,17 +112,17 @@
     "title": "BudgetEase",
     "companyName": "FinSync Solutions",
     "id": 7,
-    "description": "BudgetEase is a personal finance app that simplifies money management. It tracks spending, sets budgets, and visualizes data through interactive charts. AI categorizes expenses and provides saving suggestions. Bill reminders, goal tracking, and multi-currency support enhance financial planning. Cloud sync and encryption keep data secure. BudgetEase helps users make smarter decisions for family finances, small businesses, or personal budgeting. Its intuitive interface ensures that managing money is clear, simple, and efficient every day.",
+    "description": "BudgetEase is a personal finance and expense tracking app designed to make money management simple and effective. It allows users to set monthly budgets, track spending, and visualize financial data through interactive charts. The app categorizes expenses automatically using smart AI detection and provides saving recommendations. BudgetEase also features bill reminders, goal tracking, and multi-currency support for travelers. With data encryption and cloud synchronization, your financial information stays private and secure. Whether you’re managing family expenses or small business finances, BudgetEase empowers you to make smarter financial decisions with clarity and confidence every day.",
     "size": 42,
     "reviews": "1.7K",
     "ratingAvg": 4.4,
     "downloads": "5.8M",
     "ratings": [
-      { "name": "1 star", "count": 250 },
-      { "name": "2 star", "count": 300 },
-      { "name": "3 star", "count": 350 },
-      { "name": "4 star", "count": 400 },
-      { "name": "5 star", "count": 450 }
+      { "name": "1 star", "count": 90 },
+      { "name": "2 star", "count": 130 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 520 },
+      { "name": "5 star", "count": 760 }
     ]
   },
   {
@@ -130,17 +130,17 @@
     "title": "TravelMate",
     "companyName": "GlobeLink",
     "id": 8,
-    "description": "TravelMate is a travel companion app for booking flights, hotels, and activities. It organizes itineraries, provides live flight updates, weather forecasts, and local recommendations. Users can store travel documents securely and access them offline. Expense tracking and multi-language translation support smooth international trips. With an elegant interface and smart travel insights, TravelMate ensures every adventure is stress-free, affordable, and enjoyable. The app empowers users to explore the world with confidence and convenience.",
+    "description": "TravelMate is your all-in-one travel companion app designed to simplify trip planning and enhance your journeys. It helps you book flights, hotels, and activities while organizing your itinerary automatically. TravelMate also provides live flight updates, weather forecasts, and local recommendations. Users can store travel documents securely and access them offline. The app includes an expense tracker for managing travel budgets and supports multi-language translation for international trips. With an elegant interface and smart travel insights, TravelMate ensures every adventure is smooth, affordable, and stress-free. It’s your ultimate travel assistant for exploring the world with confidence.",
     "size": 77,
     "reviews": "2.6K",
     "ratingAvg": 4.6,
     "downloads": "8.8M",
     "ratings": [
-      { "name": "1 star", "count": 300 },
-      { "name": "2 star", "count": 350 },
-      { "name": "3 star", "count": 400 },
-      { "name": "4 star", "count": 500 },
-      { "name": "5 star", "count": 600 }
+      { "name": "1 star", "count": 120 },
+      { "name": "2 star", "count": 150 },
+      { "name": "3 star", "count": 230 },
+      { "name": "4 star", "count": 700 },
+      { "name": "5 star", "count": 1400 }
     ]
   }
 ]

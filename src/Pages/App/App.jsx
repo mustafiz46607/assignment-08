@@ -1,9 +1,11 @@
-import React from 'react';
+import React, { use } from 'react';
 
-const App = () => {
+const App = ({appPromise}) => {
+    const data=use(appPromise)
+    console.log(data)
     return (
         <div>
-            
+            <h1>single app</h1>
         </div>
     );
 };
