@@ -3,6 +3,9 @@ import { createBrowserRouter } from "react-router";
 import Root from '../Pages/Root/Root';
 import ErrorPage from '../Pages/Error-page/ErrorPage';
 import Home from '../Pages/Home/Home';
+import Apps from '../Pages/Apps/Apps';
+import AppsDetails from '../Pages/AppsDetails/AppsDetails';
+import Instalation from '../Pages/Instalation/Instalation';
 
 
 export const router = createBrowserRouter([
@@ -13,9 +16,23 @@ export const router = createBrowserRouter([
     children:[
       {
         index:true,
+        loader:()=>fetch('/top_app_data.json'),
         path:"/",
         Component:Home
-      }
+      },
+      {
+        path:'/Apps',
+        Component: Apps
+      },
+      {
+        path:'/AppsDetails/:id',
+         loader:()=>fetch('/top_app_data.json'),
+        Component: AppsDetails
+      },
+      {
+        path:'/Instalation',
+        Component: Instalation
+      },
     ]
   },
 ]);

@@ -1,0 +1,362 @@
+[
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/888/888879.png",
+    "title": "ChatEase",
+    "companyName": "SoftWave Ltd",
+    "id": 1,
+    "description": "ChatEase is a next-generation chat application designed for seamless real-time communication between individuals and groups. It combines AI-powered message suggestions, emoji prediction, and auto-translation to make conversations smarter and faster. The app also includes advanced privacy controls, customizable themes, and cloud sync for accessing your chats from multiple devices. Push notifications ensure you never miss a message, while its end-to-end encryption keeps your data secure. ChatEase provides a smooth interface with minimal battery usage and is ideal for personal chats, team collaboration, and joining public communities.",
+    "size": 45,
+    "reviews": "1.2K",
+    "ratingAvg": 4.5,
+    "downloads": "5M",
+    "ratings": [
+      { "name": "1 star", "count": 200 },
+      { "name": "2 star", "count": 250 },
+      { "name": "3 star", "count": 350 },
+      { "name": "4 star", "count": 450 },
+      { "name": "5 star", "count": 500 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/732/732190.png",
+    "title": "DocuPro",
+    "companyName": "ByteStack Technologies",
+    "id": 2,
+    "description": "DocuPro is a cloud-based document collaboration platform for professionals, students, and businesses. It allows creating, editing, and sharing files in real time with advanced formatting and version control. Teams can co-edit documents with instant updates and live chat integration. Automatic cloud backups ensure work is never lost. AI proofreading and grammar correction help write confidently. It supports PDF conversion, digital signatures, and offline editing. With an intuitive interface and keyboard shortcuts, DocuPro enhances productivity and secures all your documentation needs wherever you are.",
+    "size": 82,
+    "reviews": "860K",
+    "ratingAvg": 4.2,
+    "downloads": "4.2M",
+    "ratings": [
+      { "name": "1 star", "count": 150 },
+      { "name": "2 star", "count": 200 },
+      { "name": "3 star", "count": 300 },
+      { "name": "4 star", "count": 400 },
+      { "name": "5 star", "count": 450 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/732/732084.png",
+    "title": "TaskFlow",
+    "companyName": "Organizo",
+    "id": 3,
+    "description": "TaskFlow is a smart project management and productivity app that simplifies task organization, tracking, and completion. Teams and individuals can create detailed to-do lists, assign deadlines, and monitor progress visually with Kanban boards. Built-in reminders, calendar view, and real-time notifications ensure nothing slips through the cracks. Integration with Slack, Google Drive, and Trello enables smoother workflows. TaskFlow’s analytics dashboard provides insights into performance and task completion trends. Perfect for work, school, or personal goals, TaskFlow keeps users organized, focused, and productive.",
+    "size": 60,
+    "reviews": "2.1K",
+    "ratingAvg": 4.7,
+    "downloads": "7.5M",
+    "ratings": [
+      { "name": "1 star", "count": 250 },
+      { "name": "2 star", "count": 300 },
+      { "name": "3 star", "count": 400 },
+      { "name": "4 star", "count": 500 },
+      { "name": "5 star", "count": 700 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/888/888853.png",
+    "title": "FitTrack",
+    "companyName": "ActivePulse Inc.",
+    "id": 4,
+    "description": "FitTrack is a health and fitness app that helps users achieve wellness goals with personalized insights. It tracks workouts, steps, heart rate, and sleep patterns using motion sensors. Guided workout plans, nutrition tracking, and hydration reminders support a balanced lifestyle. Users can set goals, view progress charts, and sync with wearables for real-time data. Motivational badges and daily challenges turn fitness into an engaging experience, promoting consistency, discipline, and measurable results. FitTrack ensures a complete wellness journey for users of all fitness levels.",
+    "size": 55,
+    "reviews": "1.5K",
+    "ratingAvg": 4.3,
+    "downloads": "6.2M",
+    "ratings": [
+      { "name": "1 star", "count": 200 },
+      { "name": "2 star", "count": 250 },
+      { "name": "3 star", "count": 350 },
+      { "name": "4 star", "count": 400 },
+      { "name": "5 star", "count": 500 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/732/732212.png",
+    "title": "NoteSpace",
+    "companyName": "CloudSync",
+    "id": 5,
+    "description": "NoteSpace is a lightweight note-taking app that syncs across all devices. It supports quick ideas, long journals, and collaborative notes. Cloud sync ensures data is safely backed up. Rich text editing, dark mode, tags, offline access, and secure sharing make note management seamless. Students, professionals, and writers can organize thoughts effortlessly. NoteSpace’s simple interface ensures notes are accessible anytime, making it ideal for creative and productive work. Its responsive design combines functionality with ease of use for maximum efficiency.",
+    "size": 35,
+    "reviews": "950K",
+    "ratingAvg": 4.1,
+    "downloads": "3.8M",
+    "ratings": [
+      { "name": "1 star", "count": 150 },
+      { "name": "2 star", "count": 200 },
+      { "name": "3 star", "count": 250 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 350 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/732/732228.png",
+    "title": "PhotoNest",
+    "companyName": "Visionary Pixels",
+    "id": 6,
+    "description": "PhotoNest is an intelligent photo editing app that transforms ordinary pictures into professional-quality visuals. It includes filters, background blur, AI object removal, and color correction. Smart enhancements adjust brightness, contrast, and tone automatically. Users can export high-resolution images, create albums, apply watermarks, and use cloud backup. Designed for beginners and experts, PhotoNest combines simplicity, power, and creativity into one seamless photo editing experience. The app also enables fast social sharing and easy organization of memories for photographers and hobbyists alike.",
+    "size": 90,
+    "reviews": "3.1K",
+    "ratingAvg": 4.8,
+    "downloads": "9.5M",
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 350 },
+      { "name": "3 star", "count": 400 },
+      { "name": "4 star", "count": 500 },
+      { "name": "5 star", "count": 900 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/732/732245.png",
+    "title": "BudgetEase",
+    "companyName": "FinSync Solutions",
+    "id": 7,
+    "description": "BudgetEase is a personal finance app that simplifies money management. It tracks spending, sets budgets, and visualizes data through interactive charts. AI categorizes expenses and provides saving suggestions. Bill reminders, goal tracking, and multi-currency support enhance financial planning. Cloud sync and encryption keep data secure. BudgetEase helps users make smarter decisions for family finances, small businesses, or personal budgeting. Its intuitive interface ensures that managing money is clear, simple, and efficient every day.",
+    "size": 42,
+    "reviews": "1.7K",
+    "ratingAvg": 4.4,
+    "downloads": "5.8M",
+    "ratings": [
+      { "name": "1 star", "count": 250 },
+      { "name": "2 star", "count": 300 },
+      { "name": "3 star", "count": 350 },
+      { "name": "4 star", "count": 400 },
+      { "name": "5 star", "count": 450 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/732/732179.png",
+    "title": "TravelMate",
+    "companyName": "GlobeLink",
+    "id": 8,
+    "description": "TravelMate is a travel companion app for booking flights, hotels, and activities. It organizes itineraries, provides live flight updates, weather forecasts, and local recommendations. Users can store travel documents securely and access them offline. Expense tracking and multi-language translation support smooth international trips. With an elegant interface and smart travel insights, TravelMate ensures every adventure is stress-free, affordable, and enjoyable. The app empowers users to explore the world with confidence and convenience.",
+    "size": 77,
+    "reviews": "2.6K",
+    "ratingAvg": 4.6,
+    "downloads": "8.8M",
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 350 },
+      { "name": "3 star", "count": 400 },
+      { "name": "4 star", "count": 500 },
+      { "name": "5 star", "count": 600 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/888/888847.png",
+    "title": "MindBoost",
+    "companyName": "NeuroApps",
+    "id": 9,
+    "description": "MindBoost is a cognitive training app for improving memory, focus, and problem-solving skills. It provides daily brain exercises, puzzles, and quizzes tailored to your skill level. The app tracks progress and adapts challenges to maintain engagement. Features include achievement badges, community challenges, and performance analytics. Daily reminders help maintain consistency. MindBoost is ideal for students, professionals, or anyone aiming to sharpen mental agility and cognitive resilience, turning brain training into a fun and rewarding routine.",
+    "size": 50,
+    "reviews": "1.1K",
+    "ratingAvg": 4.5,
+    "downloads": "4.7M",
+    "ratings": [
+      { "name": "1 star", "count": 150 },
+      { "name": "2 star", "count": 200 },
+      { "name": "3 star", "count": 300 },
+      { "name": "4 star", "count": 400 },
+      { "name": "5 star", "count": 450 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/732/732217.png",
+    "title": "FoodiePal",
+    "companyName": "TasteTech",
+    "id": 10,
+    "description": "FoodiePal helps users discover recipes, plan meals, and order ingredients from local stores. AI-based suggestions and dietary recommendations make cooking creative and enjoyable. Step-by-step guides, nutritional tracking, and automatic shopping lists enhance convenience. Social sharing allows posting dishes, rating recipes, and following culinary trends. The app supports multiple cuisines and adapts recipes to vegan, gluten-free, or low-carb diets. FoodiePal turns cooking into an organized and enjoyable experience for home cooks and food enthusiasts alike.",
+    "size": 65,
+    "reviews": "2.3K",
+    "ratingAvg": 4.6,
+    "downloads": "6.5M",
+    "ratings": [
+      { "name": "1 star", "count": 200 },
+      { "name": "2 star", "count": 250 },
+      { "name": "3 star", "count": 300 },
+      { "name": "4 star", "count": 400 },
+      { "name": "5 star", "count": 450 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/732/732205.png",
+    "title": "LearnMate",
+    "companyName": "EduCloud",
+    "id": 11,
+    "description": "LearnMate is an interactive learning platform with video tutorials, quizzes, and exercises across a wide range of subjects. The app adapts lessons according to learner progress and provides instant feedback to reinforce understanding. Students can track learning paths, set goals, and earn rewards for completing courses. LearnMate supports offline access, group study sessions, and integration with school curriculums. Gamified elements make studying engaging and effective, helping learners achieve academic success and lifelong learning skills.",
+    "size": 70,
+    "reviews": "1.9K",
+    "ratingAvg": 4.4,
+    "downloads": "5.9M",
+    "ratings": [
+      { "name": "1 star", "count": 150 },
+      { "name": "2 star", "count": 200 },
+      { "name": "3 star", "count": 350 },
+      { "name": "4 star", "count": 400 },
+      { "name": "5 star", "count": 500 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/888/888851.png",
+    "title": "SafeHome",
+    "companyName": "SecureTech",
+    "id": 12,
+    "description": "SafeHome is a smart home security app that allows users to monitor cameras, control locks, and receive real-time alerts. It supports automated routines, motion detection, and AI-based threat analysis to keep homes safe. Users can remotely control devices, share access with family members, and integrate with smart assistants. SafeHome provides detailed activity logs, emergency notifications, and offline camera recording. The app empowers homeowners with peace of mind, combining safety, convenience, and modern smart technology in a single platform.",
+    "size": 80,
+    "reviews": "1.3K",
+    "ratingAvg": 4.5,
+    "downloads": "6.0M",
+    "ratings": [
+      { "name": "1 star", "count": 150 },
+      { "name": "2 star", "count": 200 },
+      { "name": "3 star", "count": 300 },
+      { "name": "4 star", "count": 400 },
+      { "name": "5 star", "count": 450 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/732/732214.png",
+    "title": "MusicFlow",
+    "companyName": "TuneLab",
+    "id": 13,
+    "description": "MusicFlow is a streaming app offering millions of songs, curated playlists, and personalized recommendations. It includes offline listening, high-quality audio, and social sharing features. Users can create playlists, follow artists, and discover trending music. MusicFlow’s AI-based recommendation engine learns user preferences to suggest songs and playlists that match mood and taste. With cross-device synchronization and easy navigation, MusicFlow provides a seamless, immersive music experience for casual listeners and audiophiles alike.",
+    "size": 95,
+    "reviews": "2.5K",
+    "ratingAvg": 4.7,
+    "downloads": "8.0M",
+    "ratings": [
+      { "name": "1 star", "count": 250 },
+      { "name": "2 star", "count": 300 },
+      { "name": "3 star", "count": 350 },
+      { "name": "4 star", "count": 450 },
+      { "name": "5 star", "count": 500 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/732/732202.png",
+    "title": "WeatherWise",
+    "companyName": "SkyNet",
+    "id": 14,
+    "description": "WeatherWise provides accurate weather forecasts, severe weather alerts, and real-time radar maps. Users can view hourly, daily, and weekly predictions with temperature, precipitation, wind speed, and humidity details. The app supports multiple locations, personalized notifications, and climate trends analysis. WeatherWise also includes air quality and pollen count tracking. Its intuitive interface and precise weather data help users plan outdoor activities and stay safe during unpredictable weather conditions.",
+    "size": 55,
+    "reviews": "1.4K",
+    "ratingAvg": 4.3,
+    "downloads": "5.2M",
+    "ratings": [
+      { "name": "1 star", "count": 200 },
+      { "name": "2 star", "count": 250 },
+      { "name": "3 star", "count": 300 },
+      { "name": "4 star", "count": 350 },
+      { "name": "5 star", "count": 400 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/732/732224.png",
+    "title": "ShopEase",
+    "companyName": "RetailPro",
+    "id": 15,
+    "description": "ShopEase is an e-commerce platform for browsing, purchasing, and managing orders from multiple stores. It offers product recommendations, secure checkout, and order tracking. Users can save favorites, read reviews, and apply coupons or discounts. ShopEase integrates with multiple payment methods and provides notifications on deals and shipments. The app’s clean interface ensures a smooth shopping experience for buyers seeking convenience and variety in one place.",
+    "size": 68,
+    "reviews": "2.0K",
+    "ratingAvg": 4.5,
+    "downloads": "7.0M",
+    "ratings": [
+      { "name": "1 star", "count": 250 },
+      { "name": "2 star", "count": 300 },
+      { "name": "3 star", "count": 350 },
+      { "name": "4 star", "count": 400 },
+      { "name": "5 star", "count": 500 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/888/888848.png",
+    "title": "MeditateMe",
+    "companyName": "ZenLab",
+    "id": 16,
+    "description": "MeditateMe is a mindfulness and meditation app that guides users through daily practices, breathing exercises, and relaxation techniques. It offers sessions of various durations, sleep stories, and stress-reduction programs. The app tracks progress, sets reminders, and provides mood analytics to improve mental well-being. MeditateMe also features ambient soundscapes and customizable meditation plans. It helps beginners and experienced practitioners cultivate focus, calm, and inner peace through consistent mindfulness routines.",
+    "size": 48,
+    "reviews": "1.2K",
+    "ratingAvg": 4.4,
+    "downloads": "4.5M",
+    "ratings": [
+      { "name": "1 star", "count": 150 },
+      { "name": "2 star", "count": 200 },
+      { "name": "3 star", "count": 250 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 350 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/732/732218.png",
+    "title": "EventPlanner",
+    "companyName": "PartyTech",
+    "id": 17,
+    "description": "EventPlanner helps users organize personal and professional events effortlessly. It manages guest lists, RSVPs, budgets, and schedules. Users can create to-do lists, send reminders, and track event progress. Integration with calendars and maps enhances coordination. EventPlanner provides templates, design options, and collaboration tools for smooth event management. The app is perfect for parties, meetings, weddings, and community gatherings, making event planning structured and enjoyable.",
+    "size": 72,
+    "reviews": "1.6K",
+    "ratingAvg": 4.5,
+    "downloads": "5.7M",
+    "ratings": [
+      { "name": "1 star", "count": 200 },
+      { "name": "2 star", "count": 250 },
+      { "name": "3 star", "count": 300 },
+      { "name": "4 star", "count": 350 },
+      { "name": "5 star", "count": 400 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/732/732223.png",
+    "title": "FitMeal",
+    "companyName": "NutriTech",
+    "id": 18,
+    "description": "FitMeal is a nutrition and diet app that helps users plan meals, track calories, and maintain a balanced diet. It provides meal suggestions, recipe ideas, and progress tracking. Users can log food intake, monitor macronutrients, and set health goals. FitMeal integrates with fitness trackers to optimize dietary plans according to activity levels. The app encourages healthy eating habits and supports sustainable lifestyle choices.",
+    "size": 55,
+    "reviews": "1.4K",
+    "ratingAvg": 4.3,
+    "downloads": "5.3M",
+    "ratings": [
+      { "name": "1 star", "count": 150 },
+      { "name": "2 star", "count": 200 },
+      { "name": "3 star", "count": 300 },
+      { "name": "4 star", "count": 350 },
+      { "name": "5 star", "count": 400 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/888/888849.png",
+    "title": "LanguageBuddy",
+    "companyName": "LinguaTech",
+    "id": 19,
+    "description": "LanguageBuddy is a language learning app that helps users practice speaking, listening, reading, and writing skills. It provides interactive lessons, quizzes, flashcards, and speech recognition feedback. Users can track progress, set daily goals, and engage in gamified challenges to maintain motivation. LanguageBuddy supports multiple languages and cultural learning tips, making language acquisition fun, effective, and immersive for learners of all ages.",
+    "size": 62,
+    "reviews": "1.8K",
+    "ratingAvg": 4.6,
+    "downloads": "6.8M",
+    "ratings": [
+      { "name": "1 star", "count": 200 },
+      { "name": "2 star", "count": 250 },
+      { "name": "3 star", "count": 300 },
+      { "name": "4 star", "count": 350 },
+      { "name": "5 star", "count": 400 }
+    ]
+  },
+  {
+    "image": "https://cdn-icons-png.flaticon.com/512/732/732219.png",
+    "title": "NewsWire",
+    "companyName": "GlobalInfo",
+    "id": 20,
+    "description": "NewsWire is a real-time news app delivering updates from around the world. Users can personalize their feeds, follow topics, and receive breaking news alerts. The app includes summaries, videos, and in-depth articles across various categories. Offline reading, bookmarking, and sharing features enhance usability. NewsWire ensures users stay informed efficiently, making it a reliable source for current events and trending topics globally.",
+    "size": 58,
+    "reviews": "2.2K",
+    "ratingAvg": 4.4,
+    "downloads": "7.2M",
+    "ratings": [
+      { "name": "1 star", "count": 150 },
+      { "name": "2 star", "count": 200 },
+      { "name": "3 star", "count": 300 },
+      { "name": "4 star", "count": 350 },
+      { "name": "5 star", "count": 400 }
+    ]
+  }
+]

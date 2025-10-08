@@ -17,26 +17,26 @@ const Banner = () => {
                     </div>
                 </div>
             </div>
-            <img src={heroImage} className='pl-35 bg-[#f5f5f599]' alt="" />
+            <img src={heroImage} className='md:pl-35 bg-[#f5f5f599]' alt="" />
             <div className='bg-[linear-gradient(125.07deg,rgba(99,46,227,1),rgba(159,98,242,1)_100%)] p-6'>
                 <h1 className='text-4xl font-bold text-white text-center'>Trusted by Millions, Built for You</h1>
 
-                <div className='flex justify-around items-center p-5 text-white'>
+                <div className='flex justify-around items-center md:p-5 text-white'>
                     <div className="text-center">
                         <div className="">Total Downloads</div>
-                        <div className="text-5xl font-extrabold">29.6M</div>
+                        <div className="md:text-5xl font-extrabold">29.6M</div>
                         <div className="">21% more than last month</div>
                     </div>
 
                     <div className="text-center">
                         <div className="">Total Reviews</div>
-                        <div className="text-5xl font-extrabold">906K</div>
+                        <div className="md:text-5xl font-extrabold">906K</div>
                         <div className="">46% more than last month</div>
                     </div>
 
                     <div className="text-center">
                         <div className="">Active Apps</div>
-                        <div className="text-5xl font-extrabold">132+</div>
+                        <div className="md:text-5xl font-extrabold">132+</div>
                         <div className="">31 more will Launch</div>
                     </div>
                 </div>

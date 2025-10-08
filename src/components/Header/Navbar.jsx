@@ -1,11 +1,12 @@
 import React from 'react';
 import gitIcon from "../../assets/githubIcon.png";
 import logo from "../../assets/logo.png"
+import { Link } from 'react-router';
 const Navbar = () => {
      const links =<>
-            <li className='m-2  bg-[linear-gradient(125.07deg,rgba(99,46,227,1),rgba(159,98,242,1)_100%)] bg-clip-text text-transparent '>Home</li>
-            <li className='m-2 text-[#000000e6] text-sm font-semibold'>Apps</li>
-            <li className='m-2 text-[#000000e6] text-sm font-semibold'>Instalation</li>
+            <Link to='/'><li className='m-2  bg-[linear-gradient(125.07deg,rgba(99,46,227,1),rgba(159,98,242,1)_100%)] bg-clip-text text-transparent '>Home</li></Link>
+           <Link to='/Apps'> <li className='m-2 text-[#000000e6] text-sm font-semibold'>Apps</li> </Link>
+            <Link to='/Instalation'><li className='m-2 text-[#000000e6] text-sm font-semibold'>Instalation</li></Link>
         </>
     return (
        
@@ -21,7 +22,7 @@ const Navbar = () => {
         {links}
       </ul>
     </div>
-    <a className="btn btn-ghost text-xl  bg-[linear-gradient(125.07deg,rgba(99,46,227,1),rgba(159,98,242,1)_100%)] bg-clip-text text-transparent"><img className='w-[40px]' src={logo} alt="" />HERO.IO</a>
+    <Link to='/'><a className="btn btn-ghost text-xl  bg-[linear-gradient(125.07deg,rgba(99,46,227,1),rgba(159,98,242,1)_100%)] bg-clip-text text-transparent"><img className='w-[40px]' src={logo} alt="" />HERO.IO</a></Link>
   </div>
   <div className="navbar-center hidden lg:flex">
     <ul className="menu menu-horizontal px-1">
@@ -29,7 +30,7 @@ const Navbar = () => {
     </ul>
   </div>
   <div className="navbar-end">
-    <a className="btn bg-[linear-gradient(125.07deg,rgba(99,46,227,1),rgba(159,98,242,1)_100%)] text-white"> <img src={gitIcon} alt="" /> Contribute</a>
+    <Link to={'https://github.com/mustafiz46607'}><a className="btn bg-[linear-gradient(125.07deg,rgba(99,46,227,1),rgba(159,98,242,1)_100%)] text-white"> <img src={gitIcon} alt="" /> Contribute</a> </Link>
   </div>
 </div>
     );
