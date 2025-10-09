@@ -4,12 +4,17 @@ import ratingsIcon from '../../assets/icon-ratings.png';
 import downloadIcon from '../../assets/icon-downloads.png';
 import reviewIcon from '../../assets/icon-review.png';
 import Ratings from '../Ratings/Ratings';
+import { addToStoredDb } from '../../Utility/addToDb';
 const AppsDetails = () => {
     const { id } = useParams();
     const appId = parseInt(id)
     const data = useLoaderData();
     const singleApp = data.find(app => app.id === appId);
     const { title, image, companyName, downloads, ratingAvg, reviews, description, ratings, size } = singleApp
+    
+    const handleInstalled=(id)=>{
+        addToStoredDb(id);
+    }
 
     return (
         <div className='bg-[#f5f5f599]'>
@@ -40,7 +45,7 @@ const AppsDetails = () => {
                             <p className='text-4xl font-extrabold text-[#001931]'>{reviews}</p>
                         </div>
                     </div>
-                    <button className='btn bg-[#00d390] text-white'>Install Now({size}MB)</button>
+                    <button onClick={()=>{handleInstalled(id)}} className='btn bg-[#00d390] text-white'>Install Now({size}MB)</button>
                 </div>
             </div>
 

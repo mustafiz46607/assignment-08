@@ -3,10 +3,10 @@ import TopApp from '../TopApp/TopApp';
 import { Link } from 'react-router';
 import Apps from '../Apps/Apps';
 
-const TopApps = ({ data ,appPromise}) => {
+const TopApps = ({ data }) => {
     const [topapps, setTopApps] = useState([])
-    fetch("/all_apps_data.json").then(res=>res.json()).then(data=>console.log(data))
-    console.log(data)
+    // fetch("/all_apps_data.json").then(res=>res.json()).then(data=>console.log(data))
+    // console.log(data)
     return (
         <div className='bg-[#f5f5f599]'>
             <h1 className='text-4xl text-[#001931] text-center font-bold p-4'>Tranding Apps</h1>
@@ -22,7 +22,7 @@ const TopApps = ({ data ,appPromise}) => {
                       <button className='btn px-10 bg-[linear-gradient(125.07deg,rgba(99,46,227,1),rgba(159,98,242,1)_100%)] text-white'>Show All</button> 
                     </div> </Link>
                 </div>
-                <Apps appPromise={appPromise}></Apps>
+                
             </Suspense>
 
         </div>

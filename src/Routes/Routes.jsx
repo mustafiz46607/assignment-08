@@ -33,6 +33,7 @@ export const router = createBrowserRouter([
       },
       {
         path:'/Instalation',
+        loader:()=>fetch('/all_apps_data.json'),
         Component: Instalation
       },
     ]
