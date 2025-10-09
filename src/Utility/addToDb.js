@@ -25,4 +25,11 @@ const addToStoredDb=(id)=>{
     }
 
 }
-export {addToStoredDb,getStoredApp}
+
+const removeFromStoredDb = (id) => {
+    const storedAppData = getStoredApp();
+    const numericId = Number(id); 
+    const updatedApps = storedAppData.filter(appId => parseInt(appId) !== numericId);
+    localStorage.setItem("InstalledApp", JSON.stringify(updatedApps));
+};
+export {addToStoredDb,getStoredApp,removeFromStoredDb}

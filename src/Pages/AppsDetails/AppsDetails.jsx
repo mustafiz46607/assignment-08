@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { useLoaderData, useParams } from 'react-router';
 import ratingsIcon from '../../assets/icon-ratings.png';
 import downloadIcon from '../../assets/icon-downloads.png';
@@ -11,9 +11,11 @@ const AppsDetails = () => {
     const data = useLoaderData();
     const singleApp = data.find(app => app.id === appId);
     const { title, image, companyName, downloads, ratingAvg, reviews, description, ratings, size } = singleApp
-    
+     const [isInstalled, setIsInstalled] =useState(false);
     const handleInstalled=(id)=>{
         addToStoredDb(id);
+        setIsInstalled(true);
+
     }
 
     return (
@@ -45,7 +47,7 @@ const AppsDetails = () => {
                             <p className='text-4xl font-extrabold text-[#001931]'>{reviews}</p>
                         </div>
                     </div>
-                    <button onClick={()=>{handleInstalled(id)}} className='btn bg-[#00d390] text-white'>Install Now({size}MB)</button>
+                    <button onClick={()=>{handleInstalled(id)}} className={`btn text-white ${isInstalled ? 'bg-gray-400 cursor-not-allowed' : 'bg-[#00d390] hover:bg-[#00b377]'}`}> {isInstalled ? 'Installed' : `Install Now (${size}MB)`}</button>
                 </div>
             </div>
 

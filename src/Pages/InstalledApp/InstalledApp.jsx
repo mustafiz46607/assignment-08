@@ -2,7 +2,7 @@ import React from 'react';
 import downloadIcon from "../../assets/icon-downloads.png"
 import ratingIcon from "../../assets/icon-ratings.png"
 
-const InstalledApp = ({ singleApp }) => {
+const InstalledApp = ({ singleApp ,handleUninstall }) => {
     // console.log(singleApp)
     const {title,image,downloads,ratingAvg,size}=singleApp
     return (
@@ -18,7 +18,7 @@ const InstalledApp = ({ singleApp }) => {
                             <p>{size} MB</p>
                         </div>
                     </div>
-                    <button className="btn bg-[#00d390] text-white"> Uninstall</button>
+                    <button onClick={() => handleUninstall(singleApp.id)} className="btn bg-[#00d390] text-white"> Uninstall</button>
                 </li>
             </ul>
         </div>

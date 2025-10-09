@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { useLoaderData } from 'react-router';
-import { getStoredApp } from '../../Utility/addToDb';
+import { getStoredApp,removeFromStoredDb } from '../../Utility/addToDb';
 import TopApps from '../TopApps/TopApps';
 import TopApp from '../TopApp/TopApp';
 import InstalledApp from '../InstalledApp/InstalledApp';
@@ -33,6 +33,12 @@ const Instalation = () => {
     }, []);
 
 
+    const handleUninstall = (id) => {
+    const updatedApps = installedApp.filter(app => app.id !== id);
+    setInstalledApp(updatedApps); 
+    removeFromStoredDb(id); 
+};
+
     return (
         <div className='p-6 bg-[#f5f5f599]'>
             <h1 className='text-4xl text-[#001931] text-center font-bold p-4'>Your Installed Apps </h1>
@@ -48,7 +54,7 @@ const Instalation = () => {
                 </div>
             </div>
             {
-                installedApp.map(a => <InstalledApp key={a.id} singleApp={a}></InstalledApp>)
+                installedApp.map(a => <InstalledApp key={a.id} singleApp={a} handleUninstall={handleUninstall}></InstalledApp>)
                 
             }
         </div>
