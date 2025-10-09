@@ -34,7 +34,7 @@ const AppsDetails = () => {
                         <div>
                             <img src={downloadIcon} alt="" />
                             <h1>Downloads</h1>
-                            <p className='text-4xl font-extrabold text-[#001931]'>{downloads}</p>
+                            <p className='text-4xl font-extrabold text-[#001931]'>{downloads} M</p>
                         </div>
                         <div>
                             <img src={ratingsIcon} alt="" />

@@ -22,7 +22,7 @@ const AllApps = ({app}) => {
                         <div className="flex justify-between items-center ">
                             <div className='flex justify-around items-center'>
                                 <img className='w-[20px] mx-2' src={downloadIcon} alt="" />
-                                <p className='font-semibold text-md text-[#00d390]'>{downloads}</p>
+                                <p className='font-semibold text-md text-[#00d390]'>{downloads}M</p>
                             </div>
                             <div className='flex justify-around items-center'>
                                 <img className='w-[20px] mx-2' src={ratings} alt="" />
