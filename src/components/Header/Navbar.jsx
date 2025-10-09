@@ -6,7 +6,7 @@ const Navbar = () => {
      const links =<>
             <Link to='/'><li className='m-2  bg-[linear-gradient(125.07deg,rgba(99,46,227,1),rgba(159,98,242,1)_100%)] bg-clip-text text-transparent '>Home</li></Link>
            <Link to='/Apps'> <li className='m-2 text-[#000000e6] text-sm font-semibold'>Apps</li> </Link>
-            <Link to='/Instalation'><li className='m-2 text-[#000000e6] text-sm font-semibold'>Instalation</li></Link>
+            <Link to='/Installation'><li className='m-2 text-[#000000e6] text-sm font-semibold'>Installation</li></Link>
         </>
     return (
        

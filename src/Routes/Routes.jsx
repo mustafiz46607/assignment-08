@@ -5,7 +5,9 @@ import ErrorPage from '../Pages/Error-page/ErrorPage';
 import Home from '../Pages/Home/Home';
 import Apps from '../Pages/Apps/Apps';
 import AppsDetails from '../Pages/AppsDetails/AppsDetails';
-import Instalation from '../Pages/Instalation/Instalation';
+import Instalation from '../Pages/Installation/Installation';
+import InstalledApp from '../Pages/InstalledApp/InstalledApp';
+import Installation from '../Pages/Installation/Installation';
 
 
 export const router = createBrowserRouter([
@@ -32,9 +34,9 @@ export const router = createBrowserRouter([
         Component: AppsDetails
       },
       {
-        path:'/Instalation',
+        path:'/Installation',
         loader:()=>fetch('/all_apps_data.json'),
-        Component: Instalation
+        Component: Installation,
       },
     ]
   },

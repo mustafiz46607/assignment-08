@@ -10,7 +10,7 @@ const Apps = () => {
     const allAppsData = data
     // console.log(allAppsData)
     return (
-        <div>
+        <div className='bg-[#f5f5f599]'>
             <h1 className='text-4xl text-[#001931] text-center font-bold p-4'>Our All Applications</h1>
             <p className='text-center text-[#627382]'>Explore All Apps on the Market developed by us. We code for Millions</p>
             <div className='flex justify-between items-center p-4 '>

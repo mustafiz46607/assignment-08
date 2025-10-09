@@ -6,22 +6,23 @@ import TopApp from '../TopApp/TopApp';
 import InstalledApp from '../InstalledApp/InstalledApp';
 import App from '../../App';
 
-const Instalation = () => {
+const Installation = () => {
     const data = useLoaderData()
     const [installedApp, setInstalledApp] = useState([])
     const [sort, setSort] = useState("")
 
     const handleSort = (type) => {
+        console.log(sort)
         setSort(type)
         if (type === "High-Low") {
             const sortBySize = [...installedApp].sort((a, b) => b.downloads - a.downloads)
             setInstalledApp(sortBySize)
         }
         if (type === "Low-High") {
-            const sortByRatings = [...installedApp].sort((a, b) => a.downloads - b.downloads
+            const sortBySize = [...installedApp].sort((a, b) => a.downloads - b.downloads
             )
-            setInstalledApp(sortByRatings)
-            console.log(sortByRatings)
+            setInstalledApp(sortBySize)
+            // console.log(sortByRatings)
         }
     }
     // console.log(data)
@@ -61,4 +62,4 @@ const Instalation = () => {
     );
 };
 
-export default Instalation;
+export default Installation;

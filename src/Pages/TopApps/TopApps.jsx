@@ -1,12 +1,10 @@
-import React, { Suspense, useState } from 'react';
+import React, { Suspense, } from 'react';
 import TopApp from '../TopApp/TopApp';
 import { Link } from 'react-router';
 import Apps from '../Apps/Apps';
 
 const TopApps = ({ data }) => {
-    const [topapps, setTopApps] = useState([])
-    // fetch("/all_apps_data.json").then(res=>res.json()).then(data=>console.log(data))
-    // console.log(data)
+    
     return (
         <div className='bg-[#f5f5f599]'>
             <h1 className='text-4xl text-[#001931] text-center font-bold p-4'>Tranding Apps</h1>
