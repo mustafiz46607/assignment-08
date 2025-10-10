@@ -31,7 +31,7 @@ const Installation = () => {
         const convertedStoredAppData = storedAppData.map(id => parseInt(id))
         const installedApp = data.filter(app => convertedStoredAppData.includes(app.id))
         setInstalledApp(installedApp)
-    }, []);
+    },[]);
 
 
     const handleUninstall = (id) => {
