@@ -7,41 +7,17 @@ const Navbar = () => {
   const links = (
     <>
       <NavLink
-        to="/"
-        className={({ isActive }) =>
-          `m-2 text-sm font-semibold ${
-            isActive
-              ? 'bg-[linear-gradient(125.07deg,rgba(99,46,227,1),rgba(159,98,242,1)_100%)] bg-clip-text text-transparent border-b-2 border-[#632ee3]'
-              : 'text-[#000000e6] '
-          }`
-        }
-      >
+        to="/" className={({ isActive }) => `m-2 text-sm font-semibold ${isActive ? 'bg-[linear-gradient(125.07deg,rgba(99,46,227,1),rgba(159,98,242,1)_100%)] bg-clip-text text-transparent border-b-2 border-[#632ee3]' : 'text-[#000000e6] '}`}>
         Home
       </NavLink>
 
       <NavLink
-        to="/Apps"
-        className={({ isActive }) =>
-          `m-2 text-sm font-semibold ${
-            isActive
-              ? 'bg-[linear-gradient(125.07deg,rgba(99,46,227,1),rgba(159,98,242,1)_100%)] bg-clip-text text-transparent border-b-2 border-[#632ee3]'
-              : 'text-[#000000e6]'
-          }`
-        }
-      >
+        to="/Apps" className={({ isActive }) => `m-2 text-sm font-semibold ${ isActive ? 'bg-[linear-gradient(125.07deg,rgba(99,46,227,1),rgba(159,98,242,1)_100%)] bg-clip-text text-transparent border-b-2 border-[#632ee3]' : 'text-[#000000e6]'}`}>
         Apps
       </NavLink>
 
       <NavLink
-        to="/Installation"
-        className={({ isActive }) =>
-          `m-2 text-sm font-semibold ${
-            isActive
-              ? 'bg-[linear-gradient(125.07deg,rgba(99,46,227,1),rgba(159,98,242,1)_100%)] bg-clip-text text-transparent border-b-2 border-[#632ee3]'
-              : 'text-[#000000e6]'
-          }`
-        }
-      >
+        to="/Installation" className={({ isActive }) => `m-2 text-sm font-semibold ${ isActive ? 'bg-[linear-gradient(125.07deg,rgba(99,46,227,1),rgba(159,98,242,1)_100%)] bg-clip-text text-transparent border-b-2 border-[#632ee3]' : 'text-[#000000e6]'}`}>
         Installation
       </NavLink>
     </>
