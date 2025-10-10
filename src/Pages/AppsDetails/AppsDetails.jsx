@@ -33,17 +33,17 @@ const AppsDetails = () => {
                     <div className='flex gap-16 items-center my-6'>
                         <div>
                             <img src={downloadIcon} alt="" />
-                            <h1>Downloads</h1>
+                            <h1 className='text-[#001931]'>Downloads</h1>
                             <p className='text-4xl font-extrabold text-[#001931]'>{downloads} M</p>
                         </div>
                         <div>
                             <img src={ratingsIcon} alt="" />
-                            <h1>Average Ratings</h1>
+                            <h1 className='text-[#001931]'>Average Ratings</h1>
                             <p className='text-4xl font-extrabold text-[#001931]'>{ratingAvg}</p>
                         </div>
                         <div>
                             <img src={reviewIcon} alt="" />
-                            <h1>Total Reviews</h1>
+                            <h1 className='text-[#001931]'>Total Reviews</h1>
                             <p className='text-4xl font-extrabold text-[#001931]'>{reviews}</p>
                         </div>
                     </div>
