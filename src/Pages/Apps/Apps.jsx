@@ -26,7 +26,7 @@ const Apps = () => {
     }, [query, allAppsData]);
 
     return (
-        <div className="bg-[#f5f5f599] min-h-screen">
+        <div className="bg-[#EDEDED] ">
             <h1 className="text-4xl text-[#001931] text-center font-bold p-4">
                 Our All Applications
             </h1>
@@ -52,7 +52,7 @@ const Apps = () => {
             </div>
 
             <Suspense fallback={<span>Loading...</span>}>
-                <div className="md:grid grid-cols-4 gap-4 m-4 pb-6">
+                <div className="md:grid grid-cols-4 gap-4 p-4 pb-6">
                     {
                         filteredApps.length > 0 ? (
                             filteredApps.map((app) => (<AllApps key={app.id} app={app}></AllApps>)))

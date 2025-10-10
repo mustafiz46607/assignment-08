@@ -8,8 +8,8 @@ const AllApps = ({app}) => {
     return (
         <div>
             <Link to={`/AppsDetails/${app.id}`}>
-            <div className='bg-[#f5f5f599]'>
-                <div className="m-2 card bg-white md:w-75 shadow-md ">
+            <div className='bg-[#EDEDED]'>
+                <div className="my-2 card bg-white md:w-70 shadow-md ">
                     <figure className="p-4 m-2 rounded-lg bg-[#d9d9d9] ">
                         <img
                             src={image}
@@ -17,7 +17,7 @@ const AllApps = ({app}) => {
                             className="rounded-xl  md:w-[240px] " />
                     </figure>
                     <div className=" m-4 text-start">
-                        <h2 className="card-title text-xl font-semibold">{title}</h2>
+                        <h2 className="card-title text-[#001931] text-xl font-semibold">{title}</h2>
 
                         <div className="flex justify-between items-center ">
                             <div className='flex justify-around items-center'>

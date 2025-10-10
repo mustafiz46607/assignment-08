@@ -4,7 +4,7 @@ const Ratings = ({ rat }) => {
     // console.log(rat)
     const { name, count } = rat
     return (
-        <div>
+        <div className='bg-[#EDEDED]'>
             
             <div className='w-full p-4 '>
                 <div className='flex items-center'>

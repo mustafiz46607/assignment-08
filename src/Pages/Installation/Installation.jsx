@@ -41,13 +41,13 @@ const Installation = () => {
 };
 
     return (
-        <div className='p-6 bg-[#f5f5f599]'>
+        <div className='p-6 bg-[#EDEDED]'>
             <h1 className='text-4xl text-[#001931] text-center font-bold p-4'>Your Installed Apps </h1>
             <p className='text-center text-[#627382]'>Explore All Trending Apps on the Market developed by us</p>
             <div className='flex justify-between items-center'>
-                <p>Installed App: {installedApp.length}</p>
+                <p className='text-[#001931]'>Installed App: {installedApp.length}</p>
                 <div className="dropdown dropdown-center">
-                    <div tabIndex={0} role="button" className="btn m-1">Sort By Downloads  ⬇️</div>
+                    <div tabIndex={0} role="button" className="btn  border-none m-1">Sort By Downloads  ⬇️</div>
                     <ul tabIndex={0} className="dropdown-content menu bg-base-100 rounded-box z-1 w-52 p-2 shadow-sm">
                         <li><a onClick={() => { handleSort("High-Low") }}>High-Low</a></li>
                         <li><a onClick={() => { handleSort("Low-High") }}>Low-High</a></li>

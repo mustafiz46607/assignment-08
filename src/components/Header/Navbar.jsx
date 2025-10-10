@@ -24,7 +24,7 @@ const Navbar = () => {
   );
 
   return (
-    <div className="navbar bg-base-100 shadow-sm max-w-[1240px] mx-auto">
+    <div className="navbar bg-white shadow-sm max-w-[1240px] mx-auto">
       <div className="navbar-start">
         <div className="dropdown">
           <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
@@ -67,7 +67,7 @@ const Navbar = () => {
           href="https://github.com/mustafiz46607"
           target="_blank"
           rel="noopener noreferrer"
-          className="btn bg-[linear-gradient(125.07deg,rgba(99,46,227,1),rgba(159,98,242,1)_100%)] text-white flex items-center gap-2"
+          className="btn border-none bg-[linear-gradient(125.07deg,rgba(99,46,227,1),rgba(159,98,242,1)_100%)] text-white flex items-center gap-2"
         >
           <img src={gitIcon} alt="" className="w-5 h-5" /> Contribute
         </a>

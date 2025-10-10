@@ -19,7 +19,7 @@ const AppsDetails = () => {
     }
 
     return (
-        <div className='bg-[#f5f5f599]'>
+        <div className='bg-[#EDEDED]'>
             <div className='md:flex justify-between items-center gap-2 p-4 '>
                 <div className=' w-1.5/6'>
                     <img src={image} alt="" className='w-[320px]  m-4 p-2 bg-white shadow-md rounded-lg' />
@@ -47,7 +47,7 @@ const AppsDetails = () => {
                             <p className='text-4xl font-extrabold text-[#001931]'>{reviews}</p>
                         </div>
                     </div>
-                    <button onClick={()=>{handleInstalled(id)}} className={`btn text-white ${isInstalled ? 'bg-gray-400 cursor-not-allowed' : 'bg-[#00d390] hover:bg-[#00b377]'}`}> {isInstalled ? 'Installed' : `Install Now (${size}MB)`}</button>
+                    <button onClick={()=>{handleInstalled(id)}} className={`btn border-none text-white ${isInstalled ? 'bg-gray-400 cursor-not-allowed' : 'bg-[#00d390] hover:bg-[#00b377]'}`}> {isInstalled ? 'Installed' : `Install Now (${size}MB)`}</button>
                 </div>
             </div>
 
