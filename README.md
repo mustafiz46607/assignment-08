@@ -183,7 +183,7 @@ The application layout adapts dynamically to different screen sizes.
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/mustafiz-dev/Hero_IO_App_Discovery_Platform
 ```
 
 ### 2. Navigate to the project directory
