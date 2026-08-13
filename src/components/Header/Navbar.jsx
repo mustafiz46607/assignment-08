@@ -64,7 +64,7 @@ const Navbar = () => {
 
       <div className="navbar-end">
         <a
-          href="https://github.com/mustafiz-dev/assignment-08"
+          href="https://github.com/mustafiz-dev/Hero_IO_App_Discovery_Platform"
           target="_blank"
           rel="noopener noreferrer"
           className="btn border-none bg-[linear-gradient(125.07deg,rgba(99,46,227,1),rgba(159,98,242,1)_100%)] text-white flex items-center gap-2"
