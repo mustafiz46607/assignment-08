@@ -6,9 +6,9 @@ Hero IO provides an app-store-like experience where users can explore popular ap
 
 ## 🌐 Live Demo
 
-**Live Website:** [Add your deployed application URL here]
+**Live Website:** https://hero-io-app-discovery-platform.netlify.app/Apps
 
-**Repository:** [Add your GitHub repository URL here]
+**Repository:** https://github.com/mustafiz-dev/Hero_IO_App_Discovery_Platform
 
 ---
 
