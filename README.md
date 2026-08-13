@@ -208,36 +208,6 @@ The application will then be available on the local development server provided 
 
 ---
 
-## 🏗️ Build for Production
-
-```bash
-npm run build
-```
-
-To preview the production build locally:
-
-```bash
-npm run preview
-```
-
----
-
-## 🚀 Deployment
-
-The application is deployed as a production-ready Single Page Application.
-
-The deployment configuration supports client-side routing so that refreshing routes such as:
-
-```text
-/apps
-/apps/123
-/installation
-```
-
-does not result in a 404 error.
-
----
-
 ## 🎯 Project Highlights
 
 * Component-based React architecture
